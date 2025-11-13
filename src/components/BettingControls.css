@@ -1,0 +1,134 @@
+.betting-controls {
+  background: rgba(0, 0, 0, 0.6);
+  border: 2px solid #4a5568;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.betting-info {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.info-item {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.info-label {
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.info-value {
+  color: #fbbf24;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 100px;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-fold {
+  background: #ef4444;
+  color: white;
+}
+
+.btn-fold:hover {
+  background: #dc2626;
+}
+
+.btn-check {
+  background: #6b7280;
+  color: white;
+}
+
+.btn-check:hover {
+  background: #4b5563;
+}
+
+.btn-call {
+  background: #3b82f6;
+  color: white;
+}
+
+.btn-call:hover {
+  background: #2563eb;
+}
+
+.btn-raise {
+  background: #10b981;
+  color: white;
+}
+
+.btn-raise:hover {
+  background: #059669;
+}
+
+.btn-all-in {
+  background: #8b5cf6;
+  color: white;
+}
+
+.btn-all-in:hover {
+  background: #7c3aed;
+}
+
+.btn-secondary {
+  background: #6b7280;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background: #4b5563;
+}
+
+.custom-raise {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.raise-input {
+  padding: 12px;
+  border: 2px solid #4a5568;
+  border-radius: 8px;
+  font-size: 16px;
+  width: 150px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.raise-input:focus {
+  outline: none;
+  border-color: #10b981;
+}
